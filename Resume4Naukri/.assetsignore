@@ -1,0 +1,6 @@
+.git/
+.assetsignore
+README.md
+functions/
+worker.js
+wrangler.jsonc
